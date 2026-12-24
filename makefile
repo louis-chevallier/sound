@@ -1,0 +1,3 @@
+start :
+	python sound.py
+
